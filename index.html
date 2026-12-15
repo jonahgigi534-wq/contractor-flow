@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ContractorFlow — We turn ad clicks into booked jobs for contractors</title>
+  <meta name="description" content="ContractorFlow runs your ads and FlowAI texts every lead in seconds, qualifies them, and books the estimate on your calendar — 24/7." />
+  <meta name="theme-color" content="#143528" />
+  <meta property="og:title" content="ContractorFlow — Booked jobs, not just leads" />
+  <meta property="og:description" content="Ads that make the phone ring, and FlowAI that books every lead while you're on the job." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/phone.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <div class="nav__inner container">
+      <a class="brand" href="#top" aria-label="ContractorFlow home">
+        <span class="brand__mark"><img src="assets/logo-mark.svg" alt="" width="22" height="22" /></span>
+        <span class="brand__name">ContractorFlow</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#how">How it works</a>
+        <a href="#results">Results</a>
+        <a href="#process">Process</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav__cta">
+        <a class="btn btn--ghost-light btn--sm nav__proof" href="#results">See results</a>
+        <a class="btn btn--primary btn--sm" href="#book">Book a call</a>
+        <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#how">How it works</a>
+      <a href="#results">Results</a>
+      <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn--primary" href="#book">Book a call</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow eyebrow--light reveal"><span class="pulse-dot"></span> Lead gen + AI appointment setting for contractors</p>
+          <h1 class="hero__title reveal">We turn ad clicks into <em>booked jobs</em> for contractors.</h1>
+          <p class="hero__sub reveal">We run the ads that make your phone ring. Then <strong>FlowAI</strong> texts every lead in under 60 seconds, qualifies them, and puts the estimate on your calendar. It works 24/7, even while you're up on a roof.</p>
+          <div class="hero__actions reveal">
+            <a class="btn btn--primary btn--lg" href="#book">Book my strategy call <span class="btn__arrow">→</span></a>
+            <a class="btn btn--ghost-light btn--lg" href="#results">Show me proof first</a>
+          </div>
+          <div class="hero__trust reveal">
+            <div class="avatars" aria-hidden="true">
+              <span>R</span><span>M</span><span>H</span><span>S</span>
+            </div>
+            <p><strong data-count="50" data-suffix="+">50+</strong> contractors growing with ContractorFlow</p>
+            <!-- PLACEHOLDER: update contractor count -->
+          </div>
+        </div>
+
+        <!-- FlowAI phone demo (driven by js/flowai-demo.js) -->
+        <div class="hero__demo reveal">
+          <div class="demo-chip demo-chip--a" data-chip="reply"><span class="chip-ico">⚡</span><div><b>Replied in 8 sec</b><small>New Facebook lead</small></div></div>
+          <div class="demo-chip demo-chip--b" data-chip="qualify"><span class="chip-ico">✓</span><div><b>Lead qualified</b><small>Storm damage · homeowner</small></div></div>
+          <div class="demo-chip demo-chip--c" data-chip="booked"><span class="chip-ico">📅</span><div><b>Estimate booked</b><small>Thu · 2:30 PM</small></div></div>
+
+          <div class="phone" aria-label="FlowAI demo: an AI assistant texting a roofing lead and booking an inspection">
+            <div class="phone__frame">
+              <div class="phone__island"></div>
+              <div class="phone__screen">
+                <div class="phone__status">
+                  <span class="phone__time">9:41</span>
+                  <span class="phone__icons" aria-hidden="true">
+                    <svg viewBox="0 0 18 12" width="17"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+                    <svg viewBox="0 0 26 12" width="24"><rect x="0.5" y="0.5" width="22" height="11" rx="3" fill="none" stroke="currentColor" opacity=".5"/><rect x="2" y="2" width="17" height="8" rx="2"/><rect x="24" y="4" width="1.5" height="4" rx=".75" opacity=".5"/></svg>
+                  </span>
+                </div>
+                <div class="chat-head">
+                  <span class="chat-head__back" aria-hidden="true">‹</span>
+                  <div class="chat-head__avatar">MR</div>
+                  <div class="chat-head__meta">
+                    <b>Mike Reynolds</b>
+                    <small><span class="live-dot"></span> FlowAI is handling this lead</small>
+                  </div>
+                  <span class="chat-head__rec" aria-hidden="true">● DEMO</span>
+                </div>
+                <div class="chat-progress"><span></span></div>
+                <div class="chat" id="flowai-chat" role="log" aria-live="off"></div>
+                <div class="chat-input" aria-hidden="true">
+                  <span class="chat-input__plus">+</span>
+                  <span class="chat-input__field" id="flowai-typing-field">Text Message</span>
+                  <span class="chat-input__send">↑</span>
+                </div>
+                <div class="booked-toast" id="flowai-toast" aria-hidden="true">
+                  <div class="booked-toast__icon">✓</div>
+                  <div>
+                    <b>Appointment booked</b>
+                    <small>Roof inspection · Thu 2:30 PM</small>
+                    <small class="booked-toast__time">Lead → booked in <span id="flowai-elapsed">2m 41s</span></small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero__logos reveal">
+        <p class="mono-label">Built for the trades</p>
+        <ul class="trade-list">
+          <li>Roofing</li><li>Siding</li><li>Gutters</li><li>Windows</li><li>HVAC</li><li>Solar</li><li>Remodeling</li><li>Painting</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ AD CREATIVE CAROUSEL ============ -->
+    <section class="creatives" aria-labelledby="creatives-title">
+      <div class="container creatives__head">
+        <h2 id="creatives-title" class="display display--sm reveal">Ads that stop the scroll. <em>Leads that pick up the phone.</em></h2>
+        <p class="reveal">Real creatives we've made for contractors. Tap any ad to watch it with sound.</p>
+      </div>
+      <div class="marquee" data-marquee>
+        <div class="marquee__track" id="creative-track">
+          <!-- Cards are generated by js/main.js from the CREATIVES list -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARTNERSHIP ============ -->
+    <section class="partner">
+      <div class="container partner__inner">
+        <p class="eyebrow reveal">How we work together</p>
+        <h2 class="display reveal">You run the jobs.<br /><em>We fill the calendar.</em></h2>
+        <p class="lead reveal">You're great at the work. Chasing leads at 9pm shouldn't be your job. We build the whole pipeline, from the first ad impression to a homeowner standing in their driveway waiting for your estimator.</p>
+        <div class="partner__arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 64" width="24" height="64"><path d="M12 2v58M3 51l9 10 9-10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TWO PILLARS ============ -->
+    <section class="pillars" id="how">
+      <div class="container">
+        <h2 class="display display--md center reveal">We've boiled contractor growth down to <em>two things.</em></h2>
+        <div class="pillars__grid">
+          <article class="pillar reveal">
+            <span class="pillar__num">01</span>
+            <h3>Ads that make the phone ring</h3>
+            <p>Scroll-stopping video ads on Meta and Google, aimed at homeowners in your service area who need the work now.</p>
+            <div class="pillar__visual pillar__visual--ads" aria-hidden="true">
+              <div class="mini-ad"><span class="mini-ad__tag">Sponsored</span><div class="mini-ad__img"></div><div class="mini-ad__line"></div><div class="mini-ad__line mini-ad__line--s"></div><span class="mini-ad__btn">Get free quote</span></div>
+              <div class="mini-stats">
+                <div><small>Cost / lead</small><b>↓ 38%</b></div>
+                <div><small>Lead volume</small><b>↑ 2.4×</b></div>
+              </div>
+            </div>
+          </article>
+          <div class="pillars__plus" aria-hidden="true">+</div>
+          <article class="pillar pillar--dark reveal">
+            <span class="pillar__num">02</span>
+            <h3>FlowAI that books every lead</h3>
+            <p>Our AI appointment setter texts back in seconds, qualifies the job, handles objections, and books straight onto your calendar.</p>
+            <div class="pillar__visual pillar__visual--ai" aria-hidden="true">
+              <div class="mini-bubble mini-bubble--in">Do you do storm damage?</div>
+              <div class="mini-bubble mini-bubble--out">We sure do! I can get an inspector out Thursday. 10 AM or 2:30?</div>
+              <div class="mini-cal"><span>THU</span><b>2:30 PM</b><em>Booked ✓</em></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS / ODDS ============ -->
+    <!-- PLACEHOLDER: replace all stats below with your real numbers -->
+    <section class="odds">
+      <div class="odds__grid-bg" aria-hidden="true"></div>
+      <div class="container">
+        <h2 class="display display--md display--light reveal">Numbers from contractors who run with us…</h2>
+        <div class="odds__cards">
+          <div class="stat-card reveal">
+            <div class="stat-card__big"><span data-count="391">391</span><small>%</small></div>
+            <p class="stat-card__label">more conversions</p>
+            <p class="stat-card__sub">That's the lift industry lead-response research found when leads get a reply in the first minute. FlowAI replies in seconds, every time.</p>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-card__big"><span data-count="62">62</span><small>%</small></div>
+            <p class="stat-card__label">of leads booked</p>
+            <p class="stat-card__sub">That's the share of qualified leads FlowAI turns into a scheduled estimate without your team lifting a finger.</p>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-card__big"><span data-count="24">24</span><small>/7</small></div>
+            <p class="stat-card__label">coverage</p>
+            <p class="stat-card__sub">Nights, weekends, storm season surges. FlowAI never misses a text, never calls in sick, never forgets to follow up.</p>
+          </div>
+        </div>
+        <div class="odds__cta reveal">
+          <h3>Like those odds?</h3>
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg" href="#book">Bet on ContractorFlow <span class="btn__arrow">→</span></a>
+            <a class="btn btn--ghost-light btn--lg" href="#results">Show me proof</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="services" id="services">
+      <div class="container">
+        <p class="eyebrow reveal">Services</p>
+        <h2 class="display display--md reveal">What we do.</h2>
+        <div class="services__grid">
+          <article class="service reveal">
+            <span class="service__num">01</span>
+            <div class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11l14-6v14L3 13z M17 9h2a2 2 0 010 4h-2 M6 13l1.5 6h3L9 14" /></svg></div>
+            <h3>Paid ads</h3>
+            <ul class="checks">
+              <li>Meta (Facebook + Instagram) ads</li>
+              <li>Google Search &amp; Local Services</li>
+              <li>Hyper-local service-area targeting</li>
+              <li>Weekly optimization &amp; reporting</li>
+            </ul>
+          </article>
+          <article class="service reveal">
+            <span class="service__num">02</span>
+            <div class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M10 8.5v5l4.5-2.5z"/></svg></div>
+            <h3>Ad creative</h3>
+            <ul class="checks">
+              <li>Short-form video ads</li>
+              <li>On-site &amp; drone shoots</li>
+              <li>Static &amp; carousel ads</li>
+              <li>Hooks tested every month</li>
+            </ul>
+          </article>
+          <article class="service service--feature reveal">
+            <span class="service__num">03</span>
+            <div class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01"/></svg></div>
+            <h3>FlowAI appointment setter</h3>
+            <ul class="checks">
+              <li>Texts new leads in seconds</li>
+              <li>Qualifies job, budget &amp; timeline</li>
+              <li>Books onto your calendar</li>
+              <li>Reminders cut no-shows</li>
+            </ul>
+          </article>
+          <article class="service reveal">
+            <span class="service__num">04</span>
+            <div class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></div>
+            <h3>CRM &amp; follow-up</h3>
+            <ul class="checks">
+              <li>Pipeline built for the trades</li>
+              <li>Long-term nurture sequences</li>
+              <li>Review requests after the job</li>
+              <li>Dead-lead reactivation</li>
+            </ul>
+          </article>
+        </div>
+        <div class="center services__cta reveal">
+          <a class="btn btn--dark btn--lg" href="#book">Get the full system <span class="btn__arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESULTS / CASE STUDIES ============ -->
+    <!-- PLACEHOLDER: swap these example clients for real case studies -->
+    <section class="results" id="results">
+      <div class="container">
+        <p class="eyebrow eyebrow--light reveal">Client results</p>
+        <h2 class="display display--md display--light reveal">Contractors are booking more jobs. <em>Here's what that looks like…</em></h2>
+
+        <div class="results__tabs reveal" role="tablist" aria-label="Client type">
+          <button role="tab" aria-selected="true" aria-controls="res-full" id="tab-full">Full system</button>
+          <button role="tab" aria-selected="false" aria-controls="res-ads" id="tab-ads">Ads only</button>
+          <button role="tab" aria-selected="false" aria-controls="res-ai" id="tab-ai">FlowAI only</button>
+        </div>
+
+        <div class="results__panel" id="res-full" role="tabpanel" aria-labelledby="tab-full">
+          <article class="case reveal">
+            <video class="case__media" src="assets/videos/ad-2.mp4" poster="assets/videos/ad-2.jpg" muted loop playsinline preload="none" data-autoplay></video>
+            <div class="case__body">
+              <p class="case__tag">Metal roofing · Texas</p>
+              <h3>Ridgeline Metal Roofing</h3>
+              <ul class="case__metrics">
+                <li><b>+$410k</b> in closed jobs in 90 days</li>
+                <li><b>71</b> estimates booked by FlowAI</li>
+                <li><b>$19</b> average cost per lead</li>
+              </ul>
+            </div>
+          </article>
+          <article class="case reveal">
+            <video class="case__media" src="assets/videos/ad-3.mp4" poster="assets/videos/ad-3.jpg" muted loop playsinline preload="none" data-autoplay></video>
+            <div class="case__body">
+              <p class="case__tag">Residential roofing · Florida</p>
+              <h3>Coastal Crown Roofing</h3>
+              <ul class="case__metrics">
+                <li><b>3.1×</b> more booked inspections</li>
+                <li><b>9 sec</b> average first response</li>
+                <li><b>8 months</b> active on the program</li>
+              </ul>
+            </div>
+          </article>
+          <article class="case reveal">
+            <video class="case__media" src="assets/videos/ad-5.mp4" poster="assets/videos/ad-5.jpg" muted loop playsinline preload="none" data-autoplay></video>
+            <div class="case__body">
+              <p class="case__tag">Roof replacement · Ohio</p>
+              <h3>Northstar Exteriors</h3>
+              <ul class="case__metrics">
+                <li><b>+186%</b> revenue year over year</li>
+                <li><b>48%</b> lead-to-appointment rate</li>
+                <li><b>2</b> new crews hired</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="results__panel" id="res-ads" role="tabpanel" aria-labelledby="tab-ads" hidden>
+          <article class="case case--compact reveal">
+            <div class="case__body">
+              <p class="case__tag">Siding &amp; gutters · Georgia</p>
+              <h3>Peachtree Exteriors</h3>
+              <ul class="case__metrics"><li><b>−44%</b> cost per lead</li><li><b>212</b> leads in 60 days</li></ul>
+            </div>
+          </article>
+          <article class="case case--compact reveal">
+            <div class="case__body">
+              <p class="case__tag">Windows · Colorado</p>
+              <h3>Front Range Windows</h3>
+              <ul class="case__metrics"><li><b>5.2×</b> return on ad spend</li><li><b>$27</b> average cost per lead</li></ul>
+            </div>
+          </article>
+          <article class="case case--compact reveal">
+            <div class="case__body">
+              <p class="case__tag">Roofing · North Carolina</p>
+              <h3>Blue Ridge Roof Co.</h3>
+              <ul class="case__metrics"><li><b>+$260k</b> pipeline in one storm season</li><li><b>14</b> ad hooks tested</li></ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="results__panel" id="res-ai" role="tabpanel" aria-labelledby="tab-ai" hidden>
+          <article class="case case--compact reveal">
+            <div class="case__body">
+              <p class="case__tag">HVAC · Arizona</p>
+              <h3>Desert Air Pros</h3>
+              <ul class="case__metrics"><li><b>63%</b> of after-hours leads booked</li><li><b>0</b> missed leads in 4 months</li></ul>
+            </div>
+          </article>
+          <article class="case case--compact reveal">
+            <div class="case__body">
+              <p class="case__tag">Remodeling · Illinois</p>
+              <h3>Lakeside Remodel Group</h3>
+              <ul class="case__metrics"><li><b>1,140</b> old leads reactivated</li><li><b>38</b> appointments from dead leads</li></ul>
+            </div>
+          </article>
+          <article class="case case--compact reveal">
+            <div class="case__body">
+              <p class="case__tag">Solar · California</p>
+              <h3>Sunline Solar</h3>
+              <ul class="case__metrics"><li><b>−31%</b> no-show rate with reminders</li><li><b>12 hrs</b> saved per rep, every week</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="process" id="process">
+      <div class="container process__inner">
+        <div class="process__intro">
+          <p class="eyebrow reveal">More jobs? Simple.</p>
+          <h2 class="display display--md reveal">Ready to grow? <em>Here's how we get you there.</em></h2>
+          <div class="process__note reveal">
+            <span class="process__note-pin" aria-hidden="true"></span>
+            <p>Worst case? You walk away with a free breakdown of where your leads are leaking.</p>
+          </div>
+          <a class="btn btn--dark btn--lg reveal" href="#book">Let's get started <span class="btn__arrow">→</span></a>
+        </div>
+        <ol class="steps">
+          <li class="step reveal"><span class="step__n">01//</span><div><h3>Apply</h3><p>Tell us about your company, your service area, and the jobs you want more of.</p></div></li>
+          <li class="step reveal"><span class="step__n">02//</span><div><h3>Discovery call</h3><p>A 20-minute call to see if we're a fit and where your pipeline is losing money.</p></div></li>
+          <li class="step reveal"><span class="step__n">03//</span><div><h3>Pipeline audit</h3><p>We review your ads, response times, follow-up, and close rate, then show you the gaps.</p></div></li>
+          <li class="step reveal"><span class="step__n">04//</span><div><h3>Build &amp; launch</h3><p>Ads, creative, FlowAI, and your CRM go live in about 14 days. We handle setup.</p></div></li>
+          <li class="step reveal"><span class="step__n">05//</span><div><h3>Book &amp; scale</h3><p>Appointments land on your calendar. As your crews fill up, we scale up spend.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ WHICH ONE ARE YOU ============ -->
+    <section class="compare" id="compare">
+      <div class="container">
+        <h2 class="display display--md center reveal">When it comes to getting jobs, <em>which one are you?</em></h2>
+        <div class="compare__tabs reveal" role="tablist" aria-label="Contractor type">
+          <button role="tab" aria-selected="false" aria-controls="cmp-diy" id="ctab-diy">The DIY Contractor</button>
+          <button role="tab" aria-selected="false" aria-controls="cmp-agency" id="ctab-agency">The Agency Juggler</button>
+          <button role="tab" aria-selected="true" aria-controls="cmp-flow" id="ctab-flow">The ContractorFlow Client</button>
+        </div>
+        <div class="compare__panels">
+          <div class="compare__panel" id="cmp-diy" role="tabpanel" aria-labelledby="ctab-diy" hidden>
+            <div class="compare__text">
+              <p class="mono-label">Are you…</p>
+              <h3>The "DIY Contractor"</h3>
+              <p>You boost a post when it's slow, answer leads from the truck between jobs, and call back the next morning. By then they've already booked someone else. You're doing three jobs at once and none of them is selling.</p>
+              <ul class="xs"><li>Leads wait hours for a reply</li><li>Feast-or-famine calendar</li><li>No idea which ads actually work</li></ul>
+            </div>
+            <div class="compare__visual compare__visual--bad" aria-hidden="true"><div class="missed">3 missed calls</div><div class="missed missed--2">“Sorry, went with another company”</div></div>
+          </div>
+          <div class="compare__panel" id="cmp-agency" role="tabpanel" aria-labelledby="ctab-agency" hidden>
+            <div class="compare__text">
+              <p class="mono-label">Are you…</p>
+              <h3>The "Agency Juggler"</h3>
+              <p>One agency runs ads, a freelancer edits videos, a VA tries to call leads back, and your CRM is a spreadsheet. Everyone sends reports, and nobody owns the outcome you actually care about: booked jobs.</p>
+              <ul class="xs"><li>Paying 3–4 vendors</li><li>"Great CTR!" but an empty calendar</li><li>Leads fall through the cracks</li></ul>
+            </div>
+            <div class="compare__visual compare__visual--bad" aria-hidden="true"><div class="missed">4 invoices this month</div><div class="missed missed--2">0 owners of the result</div></div>
+          </div>
+          <div class="compare__panel" id="cmp-flow" role="tabpanel" aria-labelledby="ctab-flow">
+            <div class="compare__text">
+              <p class="mono-label">Or are you…</p>
+              <h3>A "ContractorFlow Client"</h3>
+              <p>One team owns the whole thing, from ad to appointment. Every lead gets a text in seconds, every qualified homeowner gets booked, and you spend your days running jobs and closing deals.</p>
+              <ul class="xs xs--good"><li>Instant response, 24/7</li><li>Estimates booked on your calendar</li><li>One partner, one goal</li></ul>
+            </div>
+            <div class="compare__visual compare__visual--good" aria-hidden="true">
+              <div class="cal-mini">
+                <div class="cal-mini__row"><span>Mon</span><i class="on"></i><i class="on"></i><i></i></div>
+                <div class="cal-mini__row"><span>Tue</span><i class="on"></i><i class="on"></i><i class="on"></i></div>
+                <div class="cal-mini__row"><span>Wed</span><i class="on"></i><i></i><i class="on"></i></div>
+                <div class="cal-mini__row"><span>Thu</span><i class="on"></i><i class="on"></i><i class="on"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="coupon reveal">
+          <div class="coupon__icon" aria-hidden="true">$</div>
+          <div>
+            <h3>Who doesn't want a fuller calendar?</h3>
+            <p>Let's see how many extra jobs are hiding in the leads you already get.</p>
+          </div>
+          <a class="btn btn--primary" href="#book">Make it easy <span class="btn__arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq" id="faq">
+      <div class="container faq__inner">
+        <div class="faq__head">
+          <h2 class="display display--md reveal">Frequently asked <em>questions.</em></h2>
+          <a class="btn btn--dark reveal" href="#book">Talk to a human <span class="btn__arrow">→</span></a>
+        </div>
+        <div class="faq__list">
+          <details class="faq__item reveal">
+            <summary>How much does ContractorFlow cost?</summary>
+            <p>It depends on your service area, how many jobs you want, and whether you need the full system or just FlowAI. We'll give you exact pricing on your discovery call. No long contracts, no surprise fees.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>What kind of contractors do you work with?</summary>
+            <p>Mostly home-service companies with higher-ticket jobs: roofing, siding, gutters, windows, HVAC, solar, and remodeling. If you sell jobs through in-home or on-site estimates, we're built for you.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Will FlowAI sound like a robot to my customers?</summary>
+            <p>No. FlowAI is trained on your services, pricing rules, service area, and tone. It texts like a friendly office manager, answers common questions, and hands off to your team whenever a human is needed.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Does it work with my calendar and CRM?</summary>
+            <p>Yes. FlowAI books directly into Google Calendar, Outlook, and most popular contractor CRMs. If you don't have a CRM, we'll set one up for you.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>I already have an agency. Why switch?</summary>
+            <p>Most agencies stop at the lead. We're measured on booked appointments, because a lead nobody calls back is worth nothing. You get ads, creative, and AI follow-up from one team that owns the result.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>How fast can we launch?</summary>
+            <p>Most clients are live in about 14 days. FlowAI can start working your existing leads even sooner.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="final" id="book">
+      <div class="final__grid" aria-hidden="true"></div>
+      <div class="container final__inner">
+        <p class="eyebrow eyebrow--light reveal">Ready for more jobs?</p>
+        <h2 class="display display--light reveal">Get your custom <em>growth plan</em> today.</h2>
+        <p class="lead lead--light reveal">Talk to a real person about how ContractorFlow works and what results you can expect in your market. Book a free 20-minute discovery call.</p>
+        <div class="hero__actions final__actions reveal">
+          <!-- TODO: point this at your booking link (Calendly, GHL, etc.) -->
+          <a class="btn btn--primary btn--xl" href="#book">Book my free call <span class="btn__arrow">→</span></a>
+        </div>
+        <p class="final__fine reveal">No contracts · Live in ~14 days · Built for the trades</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a class="brand brand--footer" href="#top" aria-label="ContractorFlow home">
+        <span class="brand__mark"><img src="assets/logo-mark.svg" alt="" width="22" height="22" /></span>
+        <span class="brand__name">ContractorFlow</span>
+      </a>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#how">How it works</a><a href="#results">Results</a><a href="#process">Process</a><a href="#faq">FAQ</a>
+      </nav>
+      <div class="footer__social">
+        <span class="mono-label">Follow:</span>
+        <!-- TODO: add your social profile URLs -->
+        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22 8.2a3 3 0 00-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 002 8.2 31 31 0 001.6 12 31 31 0 002 15.8a3 3 0 002.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 002.1-2.1 31 31 0 00.4-3.8 31 31 0 00-.4-3.8zM10 15V9l5.2 3z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7.3A4.7 4.7 0 1016.7 12 4.7 4.7 0 0012 7.3zm0 7.7a3 3 0 113-3 3 3 0 01-3 3zm6-7.9a1.1 1.1 0 11-1.1-1.1A1.1 1.1 0 0118 7.1zM21.9 8a5.4 5.4 0 00-1.5-3.9A5.4 5.4 0 0016.5 2.6C15 2.5 9 2.5 7.5 2.6a5.4 5.4 0 00-3.9 1.5A5.4 5.4 0 002.1 8C2 9.5 2 14.5 2.1 16a5.4 5.4 0 001.5 3.9 5.4 5.4 0 003.9 1.5c1.5.1 7.5.1 9 0a5.4 5.4 0 003.9-1.5 5.4 5.4 0 001.5-3.9c.1-1.5.1-6.5 0-8z"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8V6.2c0-.8.5-1 .9-1H17V2h-3c-3.3 0-4 2.4-4 4v2H8v3h2v11h4V11h2.7l.3-3z"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5A2.5 2.5 0 112.5 6a2.5 2.5 0 012.48-2.5zM3 8.98h4V21H3zM9.5 8.98h3.8v1.7h.05a4.2 4.2 0 013.8-2.1c4 0 4.8 2.7 4.8 6.1V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg></a>
+      </div>
+      <p class="footer__copy">© <span id="year">2026</span> ContractorFlow. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Video lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" aria-label="Close video">×</button>
+    <video class="lightbox__video" controls playsinline></video>
+  </div>
+
+  <script src="js/flowai-demo.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
